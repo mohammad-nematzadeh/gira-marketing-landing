@@ -1,0 +1,23 @@
+{
+  "name": "بازاریابی نوین گیرا (گیرا مارکتینگ)",
+  "short_name": "گیرا مارکتینگ",
+  "description": "فراتر از تولید محتوا و طراحی ظاهری؛ ساخت سیستم‌های رشد، بازاریابی و فروش داده‌محور",
+  "lang": "fa-IR",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1B3C7F",
+  "icons": [
+    {
+      "src": "assets/images/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/gira-marketing-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
